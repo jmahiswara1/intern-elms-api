@@ -96,4 +96,13 @@ class LeaveRequestController extends Controller
 
         return response()->json($leaf);
     }
+
+    public function destroy(Request $request, LeaveRequest $leaf)
+    {
+        // Authorization check: User can delete if they own it (and it's pending) or if they're admin
+        Gate::authorize('delete', $leaf);
+
+        $leaf->delete();
+        return response()->json(['message' => 'Leave request deleted successfully'], 200);
+    }
 }

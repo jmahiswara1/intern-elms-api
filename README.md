@@ -144,9 +144,7 @@ php artisan test
 ```
 
 ### Postman Collection
-File koleksi Postman lengkap (`elms_api_postman_collection.json`) disertakan di root direktori. Anda dapat mengimpornya untuk menguji endpoint:
+**[Lihat Dokumentasi Postman Lengkap](https://documenter.getpostman.com/view/50579029/2sBXc8pP5D)**
 - **Auth**: Register, Login, Social Login.
 - **Employee**: Submit Leave, Check Quota.
 - **Admin**: Approve/Reject Requests.
-
-> **[Lihat Dokumentasi Postman Lengkap](https://documenter.getpostman.com/view/50579029/2sBXc8pP5D)**
